@@ -1,0 +1,23 @@
+{
+  "name": "prestige-club",
+  "version": "1.0.0",
+  "description": "User matching API for Prestige Club",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "migrate": "node scripts/migrate.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "fastify": "^4.29.1",
+    "pg": "^8.21.0",
+    "pino-pretty": "^13.1.3"
+  }
+}
